@@ -154,7 +154,7 @@ const SECTION_QUERIES = {
 
     "Industry Reports": [
       // Manufacturing
-      "PLI scheme India", "make in India manufacturing", "India industrial output",
+      "Industry Outlook","Industry Report","Industry Record","PLI scheme India", "make in India manufacturing", "India industrial output",
       "India factory output", "India production capacity", "MSME India",
       "India industrial corridor", "India special economic zone",
       // Auto
