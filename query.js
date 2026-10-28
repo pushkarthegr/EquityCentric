@@ -118,7 +118,39 @@ const SECTION_QUERIES = {
       // Market infrastructure
       "NCDEX prices", "MCX commodity", "commodity exchange India","food inflation India"
     ],
+    Startup: [
+  // Funding & VC
+  "startup funding India", "venture capital India", "seed funding India",
+  "Series A funding India", "Series B funding India", "late stage funding India",
+  "Indian startup raises", "angel investors India", "Peak XV Partners India",
+  "Accel India funding", "Fund of Funds Startup India", "venture debt India",
 
+  // Unicorns, valuations & IPOs
+  "Indian unicorn", "new unicorn India", "startup IPO India", "tech IPO India",
+  "SME IPO startup India", "startup valuation India", "down round India startup",
+  "soonicorn India",
+
+  // Sectors
+  "fintech startup India", "UPI startup India", "edtech startup India",
+  "healthtech startup India", "agritech startup India", "SaaS startup India",
+  "AI startup India", "generative AI India startup", "quick commerce startup India",
+  "D2C brand India", "ecommerce startup India", "EV startup India",
+  "spacetech startup India", "deeptech startup India", "climate tech startup India",
+  "defence tech startup India",
+
+  // Ecosystem & policy
+  "Startup India DPIIT", "startup policy India", "angel tax India",
+  "startup incubator India", "startup accelerator India", "IIT incubator startup",
+  "Bengaluru startup ecosystem", "tier 2 city startups India",
+  "state startup policy India", "ESOP India startup",
+
+  // Companies, founders & stories
+  "Swiggy Zepto Blinkit", "PhonePe Paytm startup", "Flipkart startup",
+  "Ola Electric", "Byju's", "startup layoffs India", "startup shutdown India",
+  "startup profitability India", "Shark Tank India", "founder story India",
+  "women entrepreneurs India", "first-time founders India",
+  "startup acquisition India", "startup hiring India"
+],
     "Economic Reports": [
       // Growth
       "India GDP growth", "India GVA", "India quarterly GDP", "NSO data India",
@@ -521,7 +553,38 @@ const SECTION_QUERIES = {
       "commodity trading global", "commodity ETF flows",
       "dollar commodity correlation", "commodity demand China"
     ],
+    Startup: [
+  // Funding & VC
+  "startup funding global", "venture capital funding", "seed round raised",
+  "Series A funding", "Series B funding", "mega round startup",
+  "Andreessen Horowitz", "Y Combinator", "Sequoia Capital",
+  "SoftBank Vision Fund", "sovereign wealth fund startups", "venture debt",
 
+  // Valuations & exits
+  "new unicorn startup", "decacorn startup", "tech IPO", "startup IPO filing",
+  "SPAC startup", "startup acquisition", "down round valuation",
+  "secondary sale startup",
+
+  // Sectors
+  "AI startup funding", "generative AI startup", "AI agents startup",
+  "fintech startup", "crypto startup", "biotech startup funding",
+  "healthtech startup", "climate tech startup", "clean energy startup",
+  "EV startup", "robotics startup", "humanoid robot startup", "space startup",
+  "defense tech startup", "cybersecurity startup", "SaaS startup",
+  "quantum computing startup", "semiconductor startup",
+
+  // Ecosystem & regions
+  "Silicon Valley startups", "European startup ecosystem", "Southeast Asia startups",
+  "China startups", "Middle East startups", "Africa startups",
+  "Latin America startups", "startup accelerator", "startup regulation",
+  "startup visa",
+
+  // Founders, stories & trends
+  "startup layoffs", "startup shutdown", "founder story", "serial entrepreneur",
+  "first-time founders", "women founders funding", "Techstars demo day",
+  "TechCrunch Disrupt", "startup pivot", "bootstrapped startup",
+  "startup hiring", "startup revenue growth"
+],
     "Economic Reports": [
       // US data
       "US GDP growth", "US CPI inflation", "US PCE deflator",
